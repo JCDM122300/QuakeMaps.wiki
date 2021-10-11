@@ -1,1 +1,1 @@
-temp
+![GIF Walkthrough for what the level is so far demonstrated using SRB2K](https://github.com/JCDM122300/QuakeMaps/blob/master/Images/kart0007.png)
