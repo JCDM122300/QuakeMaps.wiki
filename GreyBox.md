@@ -1,0 +1,1 @@
+This is the greyboxing video that I did for CrawFish Gulch. Some things may be different than whats on the top down map but that should be fine.
