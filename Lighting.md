@@ -1,0 +1,2 @@
+# Overall Objective
+My overall objective for the lighting was to actually make it feel like you were exploring caves while also having it not be that dark to the point where you couldn't see; for my first time I think I did a pretty good job with it.
