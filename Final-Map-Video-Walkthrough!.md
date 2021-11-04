@@ -8,4 +8,6 @@ Here is the final map walkthrough on youtube! You can find and download it on th
 
 
 
-![https://github.com/JCDM122300/QuakeMaps/blob/master/Images/CGPreview1.png](https://youtu.be/rx0Nr-5YGn8)
+Here is the Youtube Link to the vid: https://youtu.be/rx0Nr-5YGn8
+
+(Couldn't get the thumbnail to show up properly)
